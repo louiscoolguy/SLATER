@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "slater",
-    "slug": "slater",
+    "name": "Solution Solver",
+    "slug": "solutionsolver",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "slater",
+    "scheme": "solutionsolver",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.louiscoolguy.slater",
+      "bundleIdentifier": "com.louiscoolguy.solutionsolver",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }

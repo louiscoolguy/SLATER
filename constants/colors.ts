@@ -1,19 +1,11 @@
-const tintColorLight = "#2f95dc";
-const tintColorDark = "#fff";
+import { BottomTabBar } from "@react-navigation/bottom-tabs";
 
 export const Colors = {
-  light: {
-    text: "#252424",
-    background: "#fff",
-    tint: tintColorLight,
-    tabIconDefault: "#ccc",
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: "#fff",
-    background: "#252424",
-    tint: tintColorDark,
-    tabIconDefault: "#ccc",
-    tabIconSelected: tintColorDark,
+  defaultText: "#121414",
+  defaultBackground: "#fcf7f8",
+  bottomTabBar: {
+    backgroundColor: "rgba(148, 148, 148, 0.5)", // Semi-transparent color
+    iconUnselected: "#ced3dc",
+    iconSelected: "#a31621",
   },
 };
